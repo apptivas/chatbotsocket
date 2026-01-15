@@ -18,4 +18,4 @@ enum WebSocketMessageType {
 	ERROR = "error",
 }
 
-export type { WebSocketMessage };
+export { WebSocketMessage, WebSocketMessageType };
